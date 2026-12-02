@@ -14,6 +14,8 @@
 
 ## Decisiones tomadas
 - Construir con scripts y Git desde el principio, no con cambios manuales.
+- ISO kubuntu-26.04.1-desktop-amd64.iso verificada contra el hash oficial.
+- Sesión gráfica comprobada en la VM: Wayland.
 
 ## Pendiente
 - 
