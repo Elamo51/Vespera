@@ -18,7 +18,6 @@
 - Sesión gráfica comprobada en la VM: Wayland.
 
 ## Pendiente
-- 
 
 ## Errores y soluciones
 - mkdir con sudo creó la carpeta como root -> se borró con rmdir y se creó sin sudo.
