@@ -24,3 +24,5 @@
 - Problema a la hora de añadir el ssh de seguridad para la conexión con GitHub -> 
   GitHub no tenía mi clave pública para la conexion segura por ssh, 
   se solucionó poniendo: "cat ~/.ssh/id_ed25519.pub", una vez dada la clave, se añadió en "https://github.com/settings/keys".
+- Candy Icons (EliverLara), GPLv3, https://github.com/EliverLara/candy-icons. Comprobar actividad y logotipos de terceros antes de publicar.
+- Watch_dogs splashscreen (GPLv2): SOLO uso personal en la VM. NO incluir en la ISO (marca de Ubisoft).

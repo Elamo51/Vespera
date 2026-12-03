@@ -1,0 +1,14 @@
+[Desktops]
+Id_1=9fc6d34b-414d-44d1-ba32-a1c3ffb63283
+Number=1
+Rows=1
+
+[Tiling][9fc6d34b-414d-44d1-ba32-a1c3ffb63283][8ee37b87-a216-459a-8cd2-97331f63be51]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Xwayland]
+Scale=1
+
+[org.kde.kdecoration2]
+theme=Brisa

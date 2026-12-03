@@ -19,3 +19,12 @@
 - [ ] Volver a copiar config/plasma cuando los paneles estén definitivos
 - [ ] Revisar datos personales en config/plasma antes de la ISO
 - [ ] Comprobar qué paquetes trae realmente la ISO (apache2, chromium...)
+
+## Sustituir marca Kubuntu
+- [ ] kubuntu-wallpapers, kubuntu-settings-desktop, plymouth-theme-kubuntu-logo, kubuntu-notification-helper
+- [ ] Tema de Plasma kubuntu-dark (referenciado en el tema Vespera)
+
+## Privacidad (Fase 6)
+- [ ] Auditar whoopsie, apport y userfeedback de KDE; comprobar si existe ubuntu-insights
+- [ ] Decidir sobre snapd, Firefox y Thunderbird como snap
+- [ ] No arrastrar a la ISO archivos generados por el instalador (fstab, hostname, sudoers.d)
