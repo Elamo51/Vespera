@@ -22,3 +22,7 @@ theme=Brisa
 
 [plasmarc][Theme]
 name=kubuntu-dark
+
+[ksplashrc][KSplash]
+Engine=KSplashQML
+Theme=Vespera
