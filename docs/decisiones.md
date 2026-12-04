@@ -12,6 +12,8 @@
 - Sin Snap, Debian Testing ni Sid.
 
 ## Diseño
+- Un único tema oficial: Vespera Dark.
+- No habrá modo claro ni variante clara oficial.
 - Identidad propia basada en el logotipo V.
 - Paleta violeta-magenta definida en `docs/estilo.md`.
 - Iconos propios solo para elementos esenciales.
