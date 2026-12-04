@@ -115,7 +115,9 @@ sin una necesidad justificada.
 Logotipo propio: V geométrica, trazo grueso redondeado y círculo
 superior, con degradado violeta-magenta.
 
-Paleta oscura:
+Tema visual oficial: **Vespera Dark**. Será el único tema y esquema de colores oficial de la distribución. No habrá modo claro ni variante clara oficial.
+
+Paleta oficial Vespera Dark:
 - Fondo: #100B1C
 - Panel: #181029
 - Superficie elevada: #241A3D
@@ -129,11 +131,6 @@ Paleta oscura:
 - Azul informativo: #4C8DFF
 - Error: #FF5470
 
-Paleta clara:
-- Fondo: #FBF6FF
-- Texto: #1B1330
-- Violeta: #7A3FB0
-- Magenta: #B01E73
 
 Radios permitidos: 8, 12, 16 y 24 px.
 
