@@ -1,30 +1,49 @@
 # Pendientes de Vespera
 
-## Identidad visual
-- [ ] Esquema de colores propio (Vespera Dark) en branding/colors
-- [ ] Fondos de pantalla propios, sin recursos de Apple ni de Kubuntu
-- [ ] Tema de inicio de sesión (SDDM)
-- [ ] Pantalla de arranque (Plymouth) con logotipo propio
-- [ ] Iconos del sistema (verificar licencia del paquete)
-- [ ] Nombre del sistema en os-release
-- [ ] Tipografías (verificar licencia, nada de San Francisco)
-- [ ] Dock con zoom: opcional, solo con licencia verificada (candidato: Crystal Dock)
+## Infraestructura
+- [ ] Crear la nueva máquina virtual Debian.
+- [ ] Configurar Git y SSH en Debian.
+- [ ] Revisar y adaptar los archivos heredados.
+- [ ] Preparar la estructura de construcción con live-build.
 
-## Licencias y marcas
-- [ ] Revisar política de marcas de Canonical (Ubuntu y Kubuntu)
-- [ ] Quitar iconos, logotipos y menciones de Kubuntu del sistema
-- [ ] Preparar aviso de licencias y oferta de código fuente para la ISO
+## Sistema e instalación
+- [ ] Definir la selección de aplicaciones Standard y Lite.
+- [ ] Configurar y personalizar Calamares.
+- [ ] Preparar instalación sin conexión a Internet.
+- [ ] Definir actualizaciones y gestión de kernels.
+- [ ] Configurar detección de otros sistemas operativos.
 
-## Sistema
-- [ ] Volver a copiar config/plasma cuando los paneles estén definitivos
-- [ ] Revisar datos personales en config/plasma antes de la ISO
-- [ ] Comprobar qué paquetes trae realmente la ISO (apache2, chromium...)
+## Escritorio e identidad
+- [ ] Adaptar el tema Plasma a Debian.
+- [ ] Diseñar los iconos esenciales de Vespera.
+- [ ] Crear fondos de pantalla propios.
+- [ ] Preparar SDDM y Plymouth.
+- [ ] Definir los tres diseños de escritorio.
+- [ ] Evaluar KDE Rounded Corners.
+- [ ] Comprobar licencias de recursos y componentes.
 
-## Sustituir marca Kubuntu
-- [ ] kubuntu-wallpapers, kubuntu-settings-desktop, plymouth-theme-kubuntu-logo, kubuntu-notification-helper
-- [ ] Tema de Plasma kubuntu-dark (referenciado en el tema Vespera)
+## Seguridad y privacidad
+- [ ] Definir los niveles de privacidad.
+- [ ] Auditar servicios y telemetría.
+- [ ] Elegir una interfaz gráfica para el firewall.
+- [ ] Probar Secure Boot.
+- [ ] Definir el comportamiento de actualizaciones automáticas.
 
-## Privacidad (Fase 6)
-- [ ] Auditar whoopsie, apport y userfeedback de KDE; comprobar si existe ubuntu-insights
-- [ ] Decidir sobre snapd, Firefox y Thunderbird como snap
-- [ ] No arrastrar a la ISO archivos generados por el instalador (fstab, hostname, sudoers.d)
+## Copias de seguridad
+- [ ] Integrar Timeshift para sistema y configuración.
+- [ ] Integrar Kup para archivos personales.
+- [ ] Diseñar el centro unificado de copias de seguridad.
+- [ ] Resolver el número mínimo de snapshots en Lite.
+
+## Compatibilidad y pruebas
+- [ ] Probar NVIDIA, AMD e Intel.
+- [ ] Probar Wayland, X11 y multimonitor.
+- [ ] Probar Steam, OBS y gaming.
+- [ ] Probar suspensión, audio, Bluetooth e impresoras.
+- [ ] Probar instalación y restauración.
+- [ ] Verificar rendimiento del perfil Lite.
+
+## Publicación
+- [ ] Revisar licencias.
+- [ ] Preparar documentación de instalación.
+- [ ] Realizar pruebas completas antes de generar la ISO definitiva.
