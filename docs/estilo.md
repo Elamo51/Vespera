@@ -18,9 +18,8 @@ Principios:
 - Utilizar animaciones suaves y efectos moderados.
 - Priorizar las funciones nativas de KDE Plasma.
 - Evitar imitar la apariencia de otras distribuciones, sistemas operativos o marcas.
-- Mantener una experiencia coherente tanto en modo oscuro como en modo claro.
 
-El modo oscuro será el predeterminado.
+Vespera tendrá un único tema oficial: **Vespera Dark**. La identidad visual y la interfaz estarán diseñadas alrededor de la paleta oscura. No se desarrollará un modo claro ni una variante clara oficial.
 
 ## 2. Logotipo
 
@@ -46,7 +45,7 @@ Se utilizará en los diferentes elementos de identidad de Vespera, como el Splas
 
 ## 3. Paleta de colores
 
-### 3.1. Modo oscuro
+### 3.1. Tema oficial: Vespera Dark
 
 | Elemento | Color |
 |---|---|
@@ -63,18 +62,7 @@ Se utilizará en los diferentes elementos de identidad de Vespera, como el Splas
 | Azul informativo | `#4C8DFF` |
 | Error | `#FF5470` |
 
-### 3.2. Modo claro
-
-| Elemento | Color |
-|---|---|
-| Fondo principal | `#FBF6FF` |
-| Texto principal | `#1B1330` |
-| Violeta principal | `#7A3FB0` |
-| Magenta | `#B01E73` |
-
-La paleta clara todavía necesita completar los colores de paneles, superficies, estados y elementos secundarios. Se definirán manteniendo la identidad de la paleta oscura.
-
-### 3.3. Uso de los colores
+### 3.2. Uso de los colores
 
 - El violeta será el color de marca y el principal acento visual.
 - El magenta complementará al violeta y se utilizará en degradados y detalles.
@@ -306,7 +294,7 @@ Se comprobará:
 - Contraste suficiente entre texto y fondo.
 - Diferenciación de estados y controles.
 - Legibilidad en diferentes resoluciones.
-- Coherencia entre modo oscuro y claro.
+- Coherencia de la apariencia oscura entre Plasma y las aplicaciones compatibles.
 - Visibilidad de botones, menús y elementos interactivos.
 - Ausencia de información transmitida exclusivamente mediante colores.
 
@@ -334,4 +322,36 @@ Se revisarán las licencias antes de incorporar recursos externos.
 ### Decidido
 
 - Identidad basada en la V geométrica.
-- Paleta principal vio
+- Paleta principal violeta-magenta.
+- Un único tema oficial: **Vespera Dark**.
+- No habrá modo claro ni variante clara oficial.
+- Radios de 8, 12, 16 y 24 px.
+- Diseño moderno, minimalista y coherente.
+- Animaciones suaves.
+- Iconos propios solo para elementos esenciales.
+- Breeze como alternativa.
+- Tres diseños de escritorio.
+- Panel inferior.
+- Escritorio vacío por defecto.
+- Uso de componentes nativos de KDE Plasma.
+
+### En desarrollo
+
+- Adaptación del tema global Vespera.
+- Esquema de colores propio Vespera Dark.
+- Distribución de paneles y widgets.
+- Splash de Vespera.
+
+### Pendiente de diseñar, investigar o probar
+
+- Tipografía definitiva.
+- Valores de sombras y transparencias.
+- Fondos de pantalla.
+- Decoración de ventanas mediante Aurorae.
+- SDDM.
+- Plymouth.
+- Colección inicial de iconos.
+- Los tres diseños definitivos de escritorio.
+- Compatibilidad y comportamiento en diferentes versiones de Plasma.
+
+Las propuestas pendientes no deberán tratarse como decisiones cerradas.
