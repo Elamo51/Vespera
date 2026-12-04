@@ -13,10 +13,6 @@ var layout = {
                     "immutability": "1",
                     "lastScreen": "0",
                     "wallpaperplugin": "org.kde.image"
-                },
-                "/Wallpaper/org.kde.image/General": {
-                    "DynamicMode": "0",
-                    "Image": "file:///usr/share/wallpapers/Kubuntu"
                 }
             },
             "wallpaperPlugin": "org.kde.image"
@@ -186,7 +182,7 @@ var layout = {
                             "DialogWidth": "810"
                         },
                         "/General": {
-                            "launchers": "applications:firefox_firefox.desktop,applications:org.kde.konsole.desktop"
+                            "launchers": "applications:org.kde.konsole.desktop"
                         }
                     },
                     "plugin": "org.kde.plasma.icontasks"

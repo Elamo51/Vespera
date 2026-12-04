@@ -2,10 +2,10 @@
 cursorTheme=breeze_cursors
 
 [kdeglobals][General]
-ColorScheme=BreezeDark
+ColorScheme=Vespera
 
 [kdeglobals][Icons]
-Theme=candy-icons
+Theme=breeze
 
 [kdeglobals][KDE]
 widgetStyle=Breeze
@@ -16,12 +16,8 @@ LayoutName=org.kde.breeze.desktop
 [kwinrc][WindowSwitcher]
 LayoutName=org.kde.breeze.desktop
 
-[kwinrc][org.kde.kdecoration2]
-library=org.kde.breeze
-theme=Brisa
-
 [plasmarc][Theme]
-name=kubuntu-dark
+name=breeze-dark
 
 [ksplashrc][KSplash]
 Engine=KSplashQML

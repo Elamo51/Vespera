@@ -5,33 +5,11 @@ RightButton;NoModifier=org.kde.contextmenu
 [ActionPlugins][1]
 RightButton;NoModifier=org.kde.contextmenu
 
-[Containments][103]
-activityId=
-formfactor=2
-immutability=1
-lastScreen=0
-location=4
-plugin=org.kde.panel
-wallpaperplugin=org.kde.image
-
-[Containments][103][Applets][107]
-immutability=1
-plugin=org.kde.plasma.icontasks
-
-[Containments][103][Applets][107][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
-
-[Containments][103][Applets][107][Configuration][General]
-launchers=applications:firefox_firefox.desktop,applications:org.kde.konsole.desktop
-
-[Containments][103][General]
-AppletOrder=107
-
-[Containments][26]
+[Containments][51]
 ItemGeometries-1912x1306=
+ItemGeometries-2560x1315=
 ItemGeometriesHorizontal=
-activityId=4bb5b1a2-0ef9-45d5-9e9a-90e8d7091b5d
+activityId=5b3668f9-8025-43b8-98b0-5c8f4f0fee9d
 formfactor=0
 immutability=1
 lastScreen=0
@@ -39,11 +17,10 @@ location=0
 plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
-[Containments][26][Wallpaper][org.kde.image][General]
-DynamicMode=0
-Image=file:///usr/share/wallpapers/Kubuntu
+[Containments][51][General]
+positions={"2560x1315":[]}
 
-[Containments][85]
+[Containments][52]
 activityId=
 formfactor=2
 immutability=1
@@ -52,122 +29,157 @@ location=3
 plugin=org.kde.panel
 wallpaperplugin=org.kde.image
 
-[Containments][85][Applets][106]
-immutability=1
-plugin=org.kde.plasma.clipboard
-
-[Containments][85][Applets][106][Configuration]
-popupHeight=433
-popupWidth=432
-
-[Containments][85][Applets][86]
+[Containments][52][Applets][53]
 immutability=1
 plugin=org.kde.plasma.digitalclock
 
-[Containments][85][Applets][86][Configuration]
-popupHeight=400
+[Containments][52][Applets][53][Configuration]
+PreloadWeight=55
+popupHeight=450
 popupWidth=560
 
-[Containments][85][Applets][86][Configuration][Appearance]
+[Containments][52][Applets][53][Configuration][Appearance]
+autoFontAndSize=false
 dateDisplayFormat=BesideTime
 dateFormat=longDate
 displayTimezoneFormat=FullText
 fontFamily=Noto Sans
+fontSize=12
+fontStyleName=Regular
 fontWeight=400
 
-[Containments][85][Applets][86][Configuration][ConfigDialog]
-DialogHeight=630
-DialogWidth=810
+[Containments][52][Applets][53][Configuration][ConfigDialog]
+DialogHeight=540
+DialogWidth=720
 
-[Containments][85][Applets][87]
-immutability=1
-plugin=org.kde.plasma.volume
-
-[Containments][85][Applets][87][Configuration]
-popupHeight=400
-popupWidth=560
-
-[Containments][85][Applets][87][Configuration][General]
-migrated=true
-
-[Containments][85][Applets][88]
+[Containments][52][Applets][55]
 immutability=1
 plugin=org.kde.plasma.battery
 
-[Containments][85][Applets][88][Configuration]
+[Containments][52][Applets][55][Configuration]
 popupHeight=400
 popupWidth=560
 
-[Containments][85][Applets][89]
+[Containments][52][Applets][56]
 immutability=1
 plugin=org.kde.plasma.networkmanagement
 
-[Containments][85][Applets][89][Configuration]
+[Containments][52][Applets][56][Configuration]
 popupHeight=400
 popupWidth=560
 
-[Containments][85][Applets][90]
+[Containments][52][Applets][57]
 immutability=1
 plugin=org.kde.plasma.panelspacer
 
-[Containments][85][Applets][90][Configuration][General]
+[Containments][52][Applets][57][Configuration][General]
 length=200
 
-[Containments][85][Applets][91]
+[Containments][52][Applets][58]
+immutability=1
+plugin=org.kde.plasma.panelspacer
+
+[Containments][52][Applets][58][Configuration][General]
+length=200
+
+[Containments][52][Applets][59]
 immutability=1
 plugin=org.kde.plasma.lock_logout
 
-[Containments][85][Applets][91][Configuration][General]
+[Containments][52][Applets][59][Configuration][General]
 actionsOrder=lockScreen,switchUser,requestShutDown,requestReboot,requestLogout,requestLogoutScreen,suspendToRam,suspendToDisk
 
-[Containments][85][Applets][93]
+[Containments][52][Applets][60]
 immutability=1
 plugin=org.kde.plasma.kicker
 
-[Containments][85][Applets][93][Configuration]
-popupHeight=514
-popupWidth=681
+[Containments][52][Applets][60][Configuration]
+PreloadWeight=100
+popupHeight=383
+popupWidth=300
 
-[Containments][85][Applets][93][Configuration][General]
+[Containments][52][Applets][60][Configuration][General]
 favoritesPortedToKAstats=true
 
-[Containments][85][Applets][94]
+[Containments][52][Applets][61]
 immutability=1
 plugin=org.kde.plasma.quicklaunch
 
-[Containments][85][Applets][94][Configuration][General]
+[Containments][52][Applets][61][Configuration][General]
 launcherUrls=file:///usr/share/applications/org.kde.dolphin.desktop
 
-[Containments][85][Applets][95]
+[Containments][52][Applets][62]
 immutability=1
 plugin=org.kde.plasma.quicklaunch
 
-[Containments][85][Applets][95][Configuration][General]
+[Containments][52][Applets][62][Configuration][General]
 launcherUrls=file:///usr/share/applications/org.kde.konsole.desktop
 
-[Containments][85][Applets][96]
-immutability=1
-plugin=org.kde.plasma.panelspacer
-
-[Containments][85][Applets][98]
+[Containments][52][Applets][64]
 immutability=1
 plugin=org.kde.plasma.notifications
 
-[Containments][85][Applets][98][Configuration]
+[Containments][52][Applets][64][Configuration]
 popupHeight=400
 popupWidth=560
 
-[Containments][85][Applets][99]
+[Containments][52][Applets][65]
 immutability=1
 plugin=org.kde.plasma.mediacontroller
 
-[Containments][85][Applets][99][Configuration]
+[Containments][52][Applets][65][Configuration]
 popupHeight=400
 popupWidth=560
 
-[Containments][85][General]
-AppletOrder=93;94;95;90;99;98;106;96;88;87;89;86;91
+[Containments][52][Applets][66]
+immutability=1
+plugin=org.kde.plasma.clipboard
+
+[Containments][52][Applets][66][Configuration]
+popupHeight=433
+popupWidth=432
+
+[Containments][52][Applets][69]
+immutability=1
+plugin=org.kde.plasma.brightness
+
+[Containments][52][Applets][71]
+immutability=1
+plugin=org.kde.plasma.volume
+
+[Containments][52][Applets][71][Configuration]
+PreloadWeight=55
+popupHeight=378
+popupWidth=432
+
+[Containments][52][Applets][71][Configuration][General]
+migrated=true
+
+[Containments][52][General]
+AppletOrder=60;61;62;57;66;64;65;58;69;71;59;56;53;55
+
+[Containments][67]
+activityId=
+formfactor=2
+immutability=1
+lastScreen=0
+location=4
+plugin=org.kde.panel
+wallpaperplugin=org.kde.image
+
+[Containments][67][Applets][68]
+immutability=1
+plugin=org.kde.plasma.icontasks
+
+[Containments][67][Applets][68][Configuration][ConfigDialog]
+DialogHeight=630
+DialogWidth=810
+
+[Containments][67][Applets][68][Configuration][General]
+launchers=applications:org.kde.konsole.desktop
+
+[Containments][67][General]
+AppletOrder=68
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=

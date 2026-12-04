@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "azatoth"
+            }
+        ],
+        "Description": "Tema global de Vespera Linux",
+        "Id": "Vespera",
+        "License": "GPL-3.0-or-later",
+        "Name": "Vespera",
+        "Website": ""
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;",
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "default"
+}
