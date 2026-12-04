@@ -15,6 +15,8 @@
 
 ## P1 - Sistema Vespera
 
+- [x] Definir Vespera Dark como único tema oficial; sin modo claro ni variante clara.
+
 - [ ] Integrar KDE Plasma en la imagen.
 - [ ] Definir listas Standard y Lite.
 - [ ] Evaluar y configurar Calamares.
@@ -32,7 +34,6 @@
 - [ ] App de bienvenida.
 - [ ] Detección de hardware y recomendación de perfil.
 - [ ] Tres diseños de escritorio.
-- [ ] Modo claro completo.
 - [ ] Firewall con interfaz.
 - [ ] Panel de hardware.
 - [ ] Matriz de compatibilidad ampliada.
