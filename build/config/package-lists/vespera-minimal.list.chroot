@@ -1,0 +1,9 @@
+live-boot
+live-config
+live-config-systemd
+live-tools
+user-setup
+sudo
+ca-certificates
+iproute2
+nano

@@ -1,169 +1,233 @@
-# Especificación de Vespera Linux
+# Vespera Linux - Especificación
 
-**Estado:** Diseño y decisiones del proyecto.
 **Fecha:** 4 de diciembre de 2026.
-**Versión:** 1.0 en desarrollo.
+**Estado:** diseño del proyecto. No implica que las funciones estén implementadas.
 
 ## 1. Objetivo
 
-Vespera Linux es una distribución personal basada en Debian Stable
-con KDE Plasma. Está orientada a usuarios principiantes e intermedios
+Vespera Linux será una distribución personal basada en Debian Stable
+con KDE Plasma. Estará orientada a usuarios principiantes e intermedios
 y al uso diario, estudios, trabajo, programación, videojuegos,
 multimedia y productividad.
 
 Prioridades: estabilidad, seguridad, facilidad de uso y mantenimiento.
 
-La ISO definitiva no se publicará hasta completar las pruebas necesarias.
+La ISO definitiva no se publicará hasta que las funciones estén
+definidas, implementadas y suficientemente probadas.
 
 ## 2. Plataforma
 
-- Base: Debian 13 Trixie, actualizada a la última estable disponible al lanzar.
-- Escritorio: KDE Plasma.
+- Base: Debian 13 Trixie.
 - Arquitectura: AMD64.
+- Escritorio exclusivo: KDE Plasma.
+- Gestor de inicio: SDDM.
 - Sesión predeterminada: Wayland.
 - Alternativa: X11.
 - Sistema de archivos previsto: EXT4.
 - Paquetes principales: APT/DEB.
 - Flatpak como complemento, con Flathub integrado en Discover.
-- No utilizar Snap ni Debian Testing/Sid.
+- Sin Snap.
+- Sin Debian Testing ni Sid.
 
-## 3. Filosofía de diseño
+Se utilizarán paquetes oficiales de Debian. No se añadirán repositorios
+externos para NVIDIA sin consentimiento.
 
-- Utilizar componentes existentes y mantenidos antes que desarrollar alternativas propias.
-- Evitar servicios y aplicaciones innecesarios.
-- No imitar macOS ni otras distribuciones.
+## 3. Filosofía
+
+- Estabilidad antes que novedades.
+- Componentes existentes y mantenidos antes que herramientas propias.
+- Evitar aplicaciones duplicadas y servicios innecesarios.
 - Utilizar las funciones nativas de KDE Plasma.
-- Mantener una experiencia coherente y sencilla.
+- No imitar macOS ni otras distribuciones.
 - No prometer compatibilidad o funciones que no hayan sido probadas.
 
 ## 4. Perfiles
 
 Solo habrá dos perfiles:
 
-- Standard: experiencia visual completa, animaciones, transparencias y efectos.
-- Lite: reducción de efectos y servicios opcionales para equipos modestos.
+**Standard**
+- Efectos, animaciones, transparencias y desenfoques de Plasma.
+- Experiencia visual completa.
 
-Ambos deben conservar las mismas funciones esenciales.
-La recomendación de perfil será local, voluntaria y transparente.
+**Lite**
+- Reducción de efectos, animaciones y desenfoques.
+- Indexación configurable.
+- Menos servicios opcionales.
+- Mismas funciones esenciales.
+
+La recomendación automática será local, voluntaria y transparente.
+Tendrá en cuenta RAM, CPU, GPU, almacenamiento y resolución.
 
 ## 5. Instalación
 
+Calamares es el candidato para el instalador definitivo.
+
 Se contemplan dos modalidades:
 
-- Sencilla: borrar el disco e instalar; instalación junto a otro sistema únicamente cuando sea seguro.
-- Personalizada: selección manual de particiones y aplicaciones.
+**Sencilla**
+- Borrar el disco.
+- Instalar junto a otro sistema únicamente cuando sea seguro.
+
+**Personalizada**
+- Configuración manual de particiones.
+- Selección individual de aplicaciones.
 
 Requisitos:
-- Instalación básica funcional sin conexión a Internet.
+- Funcionamiento sin Internet con un sistema básico completo.
 - Idioma, teclado y zona horaria configurables.
-- Usuario con permisos sudo.
-- Contraseña obligatoria.
-- Inicio automático opcional, con advertencia.
+- Usuario con sudo y contraseña obligatoria.
 - Sin acceso directo a root.
-- Activar os-prober para detectar otros sistemas operativos.
-- No ofrecer cifrado de disco en esta versión.
+- Inicio automático opcional, con advertencia.
+- Detección de otros sistemas mediante os-prober.
+- Sin cifrado de disco en el instalador.
 
-BitLocker, RAID, cifrado previo y situaciones que no puedan identificarse
-con seguridad deben impedir cualquier automatización peligrosa.
-
-Calamares será el instalador candidato y debe probarse antes de adoptarlo.
+BitLocker, RAID, cifrado previo y situaciones que no puedan
+identificarse con seguridad deben impedir cualquier automatización
+peligrosa.
 
 ## 6. Aplicaciones
 
-Incluidas de serie:
+Incluidas:
 - Dolphin.
 - Konsole.
 - VLC.
 
 Okular será recomendado, pero no obligatorio.
 
-El resto de aplicaciones se ofrecerá por categorías y selección individual.
+El resto se ofrecerá por categorías y selección individual.
 El navegador se elegirá durante la instalación o la bienvenida.
 
-No instalar aplicaciones duplicadas ni componentes de otros escritorios
+Se priorizarán aplicaciones KDE cuando exista una alternativa
+adecuada. No se instalará otro escritorio ni aplicaciones duplicadas
 sin una necesidad justificada.
 
 ## 7. Actualizaciones
 
-- Actualizaciones de seguridad automáticas cuando sea seguro.
+- Seguridad automática cuando sea seguro.
 - Actualizaciones normales con aviso y confirmación.
-- No realizar reinicios inesperados.
-- No actualizar automáticamente a una versión mayor de Debian.
+- Sin reinicios inesperados.
+- Sin saltos automáticos de versión mayor de Debian.
 - Mantener las dos versiones anteriores del kernel cuando sea viable.
-- Las actualizaciones de Flatpak se gestionarán desde Discover.
+- Flatpak se gestionará desde Discover.
 
-## 8. Copias de seguridad
+## 8. Identidad visual
 
-Se utilizarán herramientas existentes, sin crear un motor propio.
+Logotipo propio: V geométrica, trazo grueso redondeado y círculo
+superior, con degradado violeta-magenta.
 
-Sistema y configuración:
-- Timeshift en modo rsync sobre EXT4.
-- Copia inicial durante el primer arranque.
-- Objetivo de al menos dos snapshots.
-- Destino recomendado: unidad física independiente.
-- No eliminar una copia anterior sin verificar la nueva.
-- Incluir autorización gráfica mediante pkexec.
+Paleta oscura:
+- Fondo: #100B1C
+- Panel: #181029
+- Superficie elevada: #241A3D
+- Texto: #F3ECFF
+- Texto secundario: #B9AAD8
+- Violeta: #B875DC
+- Magenta: #E0409F
+- Coral: #FF7A59
+- Naranja: #FFA94D
+- Turquesa: #2DD4BF
+- Azul informativo: #4C8DFF
+- Error: #FF5470
 
-Archivos personales:
-- Kup como solución predeterminada.
-- Copia de /home completa, con exclusiones revisables.
-- Frecuencia semanal por defecto.
-- Cifrado opcional.
-- Déjà Dup solo bajo demanda para quien quiera copias en la nube.
-- Sin integración NAS en la primera versión.
+Paleta clara:
+- Fondo: #FBF6FF
+- Texto: #1B1330
+- Violeta: #7A3FB0
+- Magenta: #B01E73
 
-Se ofrecerá un centro único de Copias de seguridad que permita
-consultar el estado y acceder a las herramientas correspondientes.
+Radios permitidos: 8, 12, 16 y 24 px.
 
-La viabilidad del mínimo de dos snapshots, especialmente en Lite,
-debe comprobarse y documentarse.
+Se aplicará la identidad a Plymouth, SDDM, pantalla de bienvenida,
+tema Plasma, Konsole, iconos, instalador y fondos.
+
+Iconos propios únicamente para elementos esenciales. Breeze será
+la alternativa predeterminada. Se respetarán las marcas y licencias
+de terceros.
+
+El escritorio tendrá tres diseños: moderno, clásico y minimalista.
+Panel inferior, launcher nativo de KDE y escritorio vacío por defecto.
+El usuario podrá configurar el panel visible o autoocultable,
+los clics de Dolphin, escritorios virtuales y la vista general.
 
 ## 9. Seguridad y privacidad
 
-Tres niveles configurables y reversibles:
+Tres niveles reversibles:
 - Equilibrado.
 - Privado.
 - Máxima privacidad.
 
-Cada nivel debe explicar sus cambios y consecuencias.
+Cada nivel explicará sus cambios y consecuencias.
 
 Antes de desactivar servicios se realizará una auditoría para evitar
 afectar al funcionamiento normal.
 
-- No habrá telemetría ni diagnósticos automáticos propios.
-- Los informes serán manuales y requerirán consentimiento.
+- Sin telemetría ni diagnósticos automáticos propios.
+- Informes manuales y con consentimiento.
 - Secure Boot nunca se desactivará automáticamente.
-- El controlador propietario NVIDIA se ofrecerá con consentimiento.
-- Firewall configurable mediante una interfaz gráfica pendiente de elección.
+- Controlador propietario NVIDIA solo con consentimiento.
+- Firewall configurable mediante interfaz gráfica pendiente de elección.
 
-## 10. Identidad visual
+## 10. Copias de seguridad
 
-La identidad se basa en el logotipo geométrico V de Vespera,
-con degradado violeta-magenta.
+No se desarrollará un motor propio.
 
-La paleta, tipografía, radios, iconos y criterios visuales se
-documentan en `docs/estilo.md`.
+**Sistema y configuración**
+- Timeshift en modo rsync sobre EXT4.
+- Copia inicial durante el primer arranque.
+- Objetivo de mínimo dos snapshots.
+- Destino recomendado: unidad física independiente.
+- No eliminar una copia anterior sin verificar la nueva.
+- Autorización gráfica mediante pkexec.
 
-Se utilizarán iconos propios solo para los elementos esenciales,
-con Breeze como alternativa.
+**Archivos personales**
+- Kup como solución predeterminada.
+- Copia de /home completa, con exclusiones revisables.
+- Frecuencia semanal por defecto.
+- Cifrado opcional.
+- Déjà Dup solo bajo demanda para copias en la nube.
+- Sin integración NAS en la primera versión.
 
-## 11. Licencias
+Centro único de Copias de seguridad con estado y accesos a Timeshift
+y Kup. La viabilidad de dos snapshots, especialmente en Lite,
+debe comprobarse.
 
-Se buscarán licencias permisivas para el código y los recursos propios.
+## 11. Herramientas propias futuras
 
-Los componentes de Debian, KDE y terceros conservarán sus licencias originales.
+- Aplicación de bienvenida en Qt/QML con Kirigami.
+- Configuración de privacidad, perfil, copias, aplicaciones y NVIDIA.
+- Panel de hardware: comprobar primero si KInfoCenter es suficiente.
+- Capa visual propia sobre Discover solo si se justifica.
 
-Antes de publicar se revisarán las obligaciones de redistribución,
-las marcas y los avisos legales.
+No se desarrollará un entorno de escritorio ni widgets propios.
 
-## 12. Estado de validación
+## 12. Pruebas
 
-Las decisiones de este documento representan el diseño previsto,
-no funciones ya implementadas.
+Debe existir una matriz con resultados reales para:
+- NVIDIA, AMD e Intel.
+- Secure Boot.
+- Wayland y X11.
+- Multimonitor y escalado.
+- Steam, OBS y gaming.
+- Suspensión y reanudación.
+- Wi-Fi, Bluetooth, audio e impresoras.
+- Timeshift y Kup.
+- Instalación y restauración.
+- Perfil Lite en equipos modestos.
 
-Toda característica deberá probarse y registrarse en la matriz
-de pruebas antes de considerarse funcional.
+Distinguir las pruebas posibles en VirtualBox de las que requieren
+hardware real.
 
-La primera ISO será una imagen mínima de validación.
-La ISO definitiva llegará después de completar las fases de desarrollo
-y las pruebas de instalación, arranque y funcionamiento.
+## 13. Licencias y publicación
+
+Se buscarán licencias permisivas para código y recursos propios.
+Los componentes de Debian, KDE y terceros conservarán sus licencias.
+
+Antes de publicar se revisarán obligaciones de redistribución,
+marcas, firmware y avisos legales.
+
+## 14. Decisiones pendientes
+
+Consultar `docs/pendientes.md`.
+
+Las propuestas no se consideran decisiones hasta que se confirmen
+y documenten.

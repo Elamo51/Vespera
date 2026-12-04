@@ -1,49 +1,54 @@
-# Pendientes de Vespera
+# Hoja de ruta de Vespera
 
-## Infraestructura
-- [ ] Crear la nueva máquina virtual Debian.
-- [ ] Configurar Git y SSH en Debian.
-- [ ] Revisar y adaptar los archivos heredados.
-- [ ] Preparar la estructura de construcción con live-build.
+## P0 - Infraestructura y primera prueba técnica
 
-## Sistema e instalación
-- [ ] Definir la selección de aplicaciones Standard y Lite.
-- [ ] Configurar y personalizar Calamares.
-- [ ] Preparar instalación sin conexión a Internet.
+- [x] Instalar Debian 13 Trixie con KDE Plasma en VirtualBox.
+- [x] Configurar autenticación SSH de GitHub.
+- [x] Clonar el repositorio en Debian.
+- [x] Crear la especificación inicial.
+- [x] Instalar herramientas de live-build.
+- [x] Crear configuración reproducible de live-build.
+- [ ] Construir y comprobar la primera ISO técnica.
+- [ ] Probar arranque BIOS y UEFI en una VM nueva.
+- [ ] Probar instalación y reinicio con el instalador provisional.
+- [ ] Documentar errores y resultados reales.
+
+## P1 - Sistema Vespera
+
+- [ ] Integrar KDE Plasma en la imagen.
+- [ ] Definir listas Standard y Lite.
+- [ ] Evaluar y configurar Calamares.
+- [ ] Preparar instalación sin conexión.
+- [ ] Configurar detección de otros sistemas.
+- [ ] Branding: colores, splash, SDDM, Plymouth, tema e iconos.
+- [ ] Integrar Timeshift con pkexec.
+- [ ] Integrar Kup.
+- [ ] Auditar servicios y niveles de privacidad.
 - [ ] Definir actualizaciones y gestión de kernels.
-- [ ] Configurar detección de otros sistemas operativos.
+- [ ] Probar en VM y hardware real.
 
-## Escritorio e identidad
-- [ ] Adaptar el tema Plasma a Debian.
-- [ ] Diseñar los iconos esenciales de Vespera.
-- [ ] Crear fondos de pantalla propios.
-- [ ] Preparar SDDM y Plymouth.
-- [ ] Definir los tres diseños de escritorio.
+## P2 - Experiencia de usuario
+
+- [ ] App de bienvenida.
+- [ ] Detección de hardware y recomendación de perfil.
+- [ ] Tres diseños de escritorio.
+- [ ] Modo claro completo.
+- [ ] Firewall con interfaz.
+- [ ] Panel de hardware.
+- [ ] Matriz de compatibilidad ampliada.
+
+## P3 - Mejoras futuras
+
 - [ ] Evaluar KDE Rounded Corners.
-- [ ] Comprobar licencias de recursos y componentes.
+- [ ] Valorar una capa visual sobre Discover.
+- [ ] Ampliar Vespera Icons.
+- [ ] Valorar módulos propios de Calamares.
 
-## Seguridad y privacidad
-- [ ] Definir los niveles de privacidad.
-- [ ] Auditar servicios y telemetría.
-- [ ] Elegir una interfaz gráfica para el firewall.
-- [ ] Probar Secure Boot.
-- [ ] Definir el comportamiento de actualizaciones automáticas.
+## Cuestiones abiertas
 
-## Copias de seguridad
-- [ ] Integrar Timeshift para sistema y configuración.
-- [ ] Integrar Kup para archivos personales.
-- [ ] Diseñar el centro unificado de copias de seguridad.
-- [ ] Resolver el número mínimo de snapshots en Lite.
-
-## Compatibilidad y pruebas
-- [ ] Probar NVIDIA, AMD e Intel.
-- [ ] Probar Wayland, X11 y multimonitor.
-- [ ] Probar Steam, OBS y gaming.
-- [ ] Probar suspensión, audio, Bluetooth e impresoras.
-- [ ] Probar instalación y restauración.
-- [ ] Verificar rendimiento del perfil Lite.
-
-## Publicación
-- [ ] Revisar licencias.
-- [ ] Preparar documentación de instalación.
-- [ ] Realizar pruebas completas antes de generar la ISO definitiva.
+- Definir nombre o seudónimo de atribución.
+- Decidir si KDE Rounded Corners se pospone.
+- Determinar aplicaciones opcionales incluidas sin Internet.
+- Elegir firewall gráfico.
+- Definir qué actualizaciones requieren snapshot previo.
+- Resolver espacio y mínimo de snapshots de Timeshift en Lite.

@@ -1,0 +1,21 @@
+# Resultados generados por live-build
+/build/binary/
+/build/chroot/
+/build/cache/
+/build/build.log
+/build/*.iso
+/build/*.iso.sha256
+/build/*.img
+/build/*.manifest
+/build/*.packages
+
+# Configuración generada por lb config
+/build/config/binary
+/build/config/bootstrap
+/build/config/chroot
+/build/config/common
+/build/config/source
+
+# Archivos temporales
+*.swp
+*~
