@@ -19,3 +19,5 @@
 # Archivos temporales
 *.swp
 *~
+
+*.bak
