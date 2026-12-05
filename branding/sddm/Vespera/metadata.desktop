@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=Vespera
+Description=Pantalla de inicio de sesión de Vespera Linux
+Author=Vespera Linux Project
+Type=sddm-theme
+Version=0.1
+Theme-Id=vespera
+Theme-API=2.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+QtVersion=6
