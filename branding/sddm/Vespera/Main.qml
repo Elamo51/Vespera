@@ -237,4 +237,5 @@ Rectangle {
         color: "#B9AAD8"
         font.pixelSize: 14
     }
+    BottomBar { anchors.fill: parent; z: 100 }
 }
