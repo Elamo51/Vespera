@@ -32,8 +32,7 @@ No restaurar íntegramente en otro equipo sin adaptar rutas y comprobar versione
 - config/plasma-org.kde.plasma.desktop-appletsrc
 - config/plasmashellrc
 - recursos/konsole
-- recursos/look-and-feel/Vespera
-- recursos/look-and-feel/Vespera-instalado
+- recursos/look-and-feel/Vespera-instalado (copia conservada del tema instalado)
 
 ## Fondos locales detectados
 

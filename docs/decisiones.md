@@ -18,7 +18,7 @@
 - Paleta violeta-magenta definida en `docs/estilo.md`.
 - Iconos propios solo para elementos esenciales.
 - Breeze como alternativa.
-- Tres diseños de escritorio.
+- Un único diseño oficial de escritorio, sin variantes.
 - Sin imitar macOS ni otras marcas.
 
 ## Instalación y cuentas
@@ -45,6 +45,11 @@
 - Equilibrado, Privado y Máxima privacidad.
 - Sin telemetría propia automática.
 - Cambios reversibles y explicados.
+
+## Licencias
+- Código propio: 0BSD (`LICENSE`).
+- Arte propio: CC0 1.0 (`LICENSE-ARTE.md`).
+- Componentes externos: conservan sus licencias.
 
 ## Construcción
 - live-build para generar imágenes Debian Live.

@@ -9,11 +9,12 @@
         ],
         "Description": "Tema global de Vespera Linux",
         "Id": "Vespera",
-        "License": "GPL-3.0-or-later",
+        "License": "Custom",
         "Name": "Vespera",
         "Website": ""
     },
     "Keywords": "Desktop;Workspace;Appearance;Look and Feel;",
     "X-Plasma-APIVersion": "2",
-    "X-Plasma-MainScript": "default"
+    "X-Plasma-MainScript": "default",
+    "X-Vespera-License-Notice": "Code: 0BSD (LICENSE); artwork: CC0-1.0 (LICENSE-ARTE.md)."
 }

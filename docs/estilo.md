@@ -130,23 +130,16 @@ No se establecerán todavía valores definitivos para sombras, transparencias o 
 
 ## 7. Paneles y escritorio
 
-Vespera utilizará KDE Plasma nativo, sin desarrollar un entorno de escritorio propio.
+Vespera utilizará KDE Plasma nativo, sin desarrollar un entorno
+de escritorio propio.
 
-El panel principal estará situado en la parte inferior.
+Habrá un único diseño oficial, sin variantes alternativas.
+Utilizará un panel inferior, widgets nativos de KDE y un escritorio
+vacío por defecto.
 
-Se contemplan tres diseños:
-
-1. **Moderno:** distribución visual contemporánea, compacta y centrada en facilitar el acceso a las aplicaciones.
-2. **Clásico:** distribución tradicional, con los elementos principales organizados de forma familiar.
-3. **Minimalista:** distribución sencilla, con menos elementos visibles y mayor protagonismo del espacio de trabajo.
-
-El usuario podrá elegir entre mantener el panel siempre visible o utilizar el autoocultamiento.
-
-Los tres diseños deberán conservar una misma identidad visual y utilizar componentes nativos de Plasma.
-
-El escritorio estará vacío por defecto, sin iconos innecesarios.
-
-Se permitirán la configuración de escritorios virtuales, la vista general de ventanas y las funciones propias de Plasma.
+El usuario podrá configurar el panel, mantenerlo visible o utilizar
+el autoocultamiento, y personalizar escritorios virtuales y la vista
+general de ventanas.
 
 ## 8. Widgets y elementos de interfaz
 
@@ -265,15 +258,19 @@ El prototipo existente se encuentra en:
 
 ### SDDM
 
-Se desarrollará un tema de inicio de sesión propio.
+- [x] Tema Vespera implementado e instalado.
+- [x] Autenticación real y gestión de errores.
+- [x] Selector de sesiones.
+- [x] Barra inferior y teclado virtual de activación manual.
+- [x] Inicio de sesión probado en Wayland y X11 en la VM Debian 13.
 
-Deberá integrar el logotipo, la paleta de colores, la tipografía y los elementos de acceso de forma coherente.
+La validación corresponde al entorno de desarrollo y no garantiza
+compatibilidad universal con todo el hardware.
 
 ### Plymouth
 
-Se desarrollará una pantalla de arranque propia que mantenga la identidad visual desde el inicio del sistema.
-
-El diseño de SDDM y Plymouth todavía está pendiente de implementación y pruebas.
+Pendiente: desarrollar una pantalla de arranque propia que mantenga
+la identidad visual de Vespera.
 
 ## 14. Aplicaciones KDE
 
@@ -320,38 +317,34 @@ Se revisarán las licencias antes de incorporar recursos externos.
 ## 17. Estado de desarrollo
 
 ### Decidido
-
 - Identidad basada en la V geométrica.
-- Paleta principal violeta-magenta.
-- Un único tema oficial: **Vespera Dark**.
-- No habrá modo claro ni variante clara oficial.
+- Paleta violeta-magenta.
+- Único tema oficial: Vespera Dark, sin variante clara.
+- Un único diseño oficial de escritorio.
+- Panel inferior y escritorio vacío por defecto.
 - Radios de 8, 12, 16 y 24 px.
-- Diseño moderno, minimalista y coherente.
-- Animaciones suaves.
-- Iconos propios solo para elementos esenciales.
-- Breeze como alternativa.
-- Tres diseños de escritorio.
-- Panel inferior.
-- Escritorio vacío por defecto.
+- Iconos propios para elementos esenciales y Breeze como alternativa.
 - Uso de componentes nativos de KDE Plasma.
 
+### Implementado y probado
+- Tema SDDM Vespera instalado.
+- Autenticación real probada en Wayland y X11 en la VM.
+- Selector de sesiones y gestión de errores.
+- Barra inferior y teclado virtual manual probados visualmente.
+
 ### En desarrollo
+- Tema global de Plasma.
+- Esquema de colores Vespera Dark.
+- Distribución definitiva del panel y widgets.
+- Splash de Plasma.
 
-- Adaptación del tema global Vespera.
-- Esquema de colores propio Vespera Dark.
-- Distribución de paneles y widgets.
-- Splash de Vespera.
-
-### Pendiente de diseñar, investigar o probar
-
+### Pendiente
 - Tipografía definitiva.
-- Valores de sombras y transparencias.
+- Sombras y transparencias.
 - Fondos de pantalla.
 - Decoración de ventanas mediante Aurorae.
-- SDDM.
 - Plymouth.
 - Colección inicial de iconos.
-- Los tres diseños definitivos de escritorio.
-- Compatibilidad y comportamiento en diferentes versiones de Plasma.
+- Compatibilidad en distintas resoluciones y versiones de Plasma.
 
 Las propuestas pendientes no deberán tratarse como decisiones cerradas.

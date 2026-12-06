@@ -141,10 +141,10 @@ Iconos propios únicamente para elementos esenciales. Breeze será
 la alternativa predeterminada. Se respetarán las marcas y licencias
 de terceros.
 
-El escritorio tendrá tres diseños: moderno, clásico y minimalista.
-Panel inferior, launcher nativo de KDE y escritorio vacío por defecto.
-El usuario podrá configurar el panel visible o autoocultable,
-los clics de Dolphin, escritorios virtuales y la vista general.
+El escritorio tendrá un único diseño oficial de Vespera, basado
+en KDE Plasma nativo. Tendrá panel inferior, launcher nativo y escritorio
+vacío por defecto. No habrá diseños alternativos. El usuario podrá
+configurar el panel, Dolphin, los escritorios virtuales y la vista general.
 
 ## 9. Seguridad y privacidad
 
@@ -216,15 +216,13 @@ hardware real.
 
 ## 13. Licencias y publicación
 
-Se buscarán licencias permisivas para código y recursos propios.
-Los componentes de Debian, KDE y terceros conservarán sus licencias.
+- Código propio: 0BSD (`LICENSE`).
+- Arte propio: CC0 1.0 (`LICENSE-ARTE.md`).
+- Componentes de Debian, KDE y terceros: conservan sus licencias.
 
-Antes de publicar se revisarán obligaciones de redistribución,
+El paquete Look-and-Feel contiene código y recursos gráficos con
+licencias diferentes. En los metadatos de KDE se declara `Custom`;
+el alcance de cada licencia se especifica en los archivos anteriores.
+
+Antes de publicar se revisarán las obligaciones de redistribución,
 marcas, firmware y avisos legales.
-
-## 14. Decisiones pendientes
-
-Consultar `docs/pendientes.md`.
-
-Las propuestas no se consideran decisiones hasta que se confirmen
-y documenten.

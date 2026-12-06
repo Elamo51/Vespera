@@ -22,7 +22,8 @@
 - [ ] Evaluar y configurar Calamares.
 - [ ] Preparar instalación sin conexión.
 - [ ] Configurar detección de otros sistemas.
-- [ ] Branding: colores, splash, SDDM, Plymouth, tema e iconos.
+- [x] SDDM: diseño, barra, teclado manual, autenticación y sesiones Wayland/X11 probados.
+- [ ] Branding restante: splash, Plymouth, tema Plasma e iconos.
 - [ ] Integrar Timeshift con pkexec.
 - [ ] Integrar Kup.
 - [ ] Auditar servicios y niveles de privacidad.
@@ -33,7 +34,7 @@
 
 - [ ] App de bienvenida.
 - [ ] Detección de hardware y recomendación de perfil.
-- [ ] Tres diseños de escritorio.
+- [ ] Completar y validar el único diseño de escritorio de Vespera.
 - [ ] Firewall con interfaz.
 - [ ] Panel de hardware.
 - [ ] Matriz de compatibilidad ampliada.
