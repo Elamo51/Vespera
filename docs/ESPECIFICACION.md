@@ -142,9 +142,11 @@ la alternativa predeterminada. Se respetarán las marcas y licencias
 de terceros.
 
 El escritorio tendrá un único diseño oficial de Vespera, basado
-en KDE Plasma nativo. Tendrá panel inferior, launcher nativo y escritorio
-vacío por defecto. No habrá diseños alternativos. El usuario podrá
-configurar el panel, Dolphin, los escritorios virtuales y la vista general.
+en KDE Plasma nativo. Tendrá un panel superior principal con reloj,
+controles y widgets del sistema, y un dock inferior centrado con
+lanzadores y tareas. El escritorio estará vacío por defecto.
+No habrá diseños alternativos. El usuario podrá personalizar el
+panel, el dock, Dolphin y los escritorios virtuales.
 
 ## 9. Seguridad y privacidad
 
@@ -226,3 +228,18 @@ el alcance de cada licencia se especifica en los archivos anteriores.
 
 Antes de publicar se revisarán las obligaciones de redistribución,
 marcas, firmware y avisos legales.
+
+## 14. Decisiones pendientes
+
+Las decisiones que todavía no están cerradas se mantienen en
+la [hoja de ruta del proyecto](pendientes.md).
+
+Cuestiones abiertas:
+
+- Definir el nombre o seudónimo de atribución.
+- Decidir si se incorpora KDE Rounded Corners.
+- Determinar las aplicaciones opcionales disponibles sin conexión.
+- Elegir una interfaz gráfica para el firewall.
+- Definir qué actualizaciones necesitan un snapshot previo.
+- Resolver el espacio y el mínimo de snapshots de Timeshift en Lite.
+

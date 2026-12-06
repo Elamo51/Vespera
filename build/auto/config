@@ -15,9 +15,9 @@ lb config noauto \
     --apt-recommends true \
     --checksums sha256 \
     --memtest none \
-    --image-name vespera-minimal \
-    --iso-application "Vespera Linux Technical Test" \
+    --image-name vespera-desktop-test \
+    --iso-application "Vespera Linux Desktop Technical Test" \
     --iso-publisher "Vespera Linux Project" \
-    --iso-volume "VESPERA_TEST" \
+    --iso-volume "VESPERA_DESKTOP_TEST" \
     --ignore-system-defaults \
     "$@"

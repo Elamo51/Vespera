@@ -18,7 +18,7 @@
 - Paleta violeta-magenta definida en `docs/estilo.md`.
 - Iconos propios solo para elementos esenciales.
 - Breeze como alternativa.
-- Un único diseño oficial de escritorio, sin variantes.
+- Un único diseño oficial: panel superior principal y dock inferior centrado.
 - Sin imitar macOS ni otras marcas.
 
 ## Instalación y cuentas

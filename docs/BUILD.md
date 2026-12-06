@@ -19,18 +19,53 @@ manualmente ni se versionan.
 `packages/base.txt` y `scripts/instalar-paquetes.sh` son auxiliares
 del entorno anfitrión, no las listas de paquetes de la ISO.
 
-## Primera imagen técnica
+## Primera imagen técnica de escritorio
 
-La primera configuración usa:
-- Debian Trixie AMD64.
-- Imagen ISO híbrida.
-- Firmware disponible desde `non-free-firmware`.
-- Sistema Live mínimo.
-- Debian Installer Live provisional para validar la cadena de instalación.
+La primera ISO técnica se ampliará para incluir un escritorio KDE Plasma.
+Todavía no se ha construido ni probado.
 
-Esta imagen no contiene KDE Plasma ni branding. No representa
-la selección definitiva de Vespera ni confirma que Debian Installer
-vaya a ser el instalador final. Calamares sigue siendo el candidato.
+### Composición prevista
+
+- Debian 13 Trixie AMD64.
+- KDE Plasma: `plasma-desktop` y `plasma-workspace`.
+- KWin para Wayland y X11.
+- SDDM y teclado virtual Qt.
+- NetworkManager y Plasma Network Management.
+- PipeWire, WirePlumber y Plasma Audio.
+- Dolphin, Konsole y VLC.
+- Discover con backend Flatpak y el paquete Flatpak.
+
+Flathub todavía debe configurarse y probarse por separado; instalar
+el backend de Discover no añade automáticamente el remoto.
+
+### Listas de paquetes
+
+- `vespera-minimal.list.chroot`: utilidades del entorno Live.
+- `vespera-desktop.list.chroot_install`: paquetes presentes tanto
+  en el sistema Live como en el sistema instalado.
+
+El sufijo `.list.chroot_install` está documentado por Debian Live
+para configuraciones que utilizan `--debian-installer live`.
+
+`packages/base.txt` y `scripts/instalar-paquetes.sh` instalan
+herramientas en el entorno anfitrión de desarrollo; no definen
+los paquetes de la ISO.
+
+### Integración visual
+
+La lista de paquetes instala SDDM y sus dependencias, pero no significa
+que el tema visual Vespera ya esté copiado y activado automáticamente
+durante la construcción de la ISO.
+
+El instalador de equipo existe por separado en
+`scripts/instalar-vespera-equipo.sh`. Su integración como hook o
+inclusión de live-build todavía debe implementarse y probarse.
+
+La primera imagen seguirá utilizando Debian Installer Live de forma
+provisional. Calamares continúa siendo el candidato para el instalador
+definitivo.
+
+La ISO aún no se ha construido ni probado.
 
 ## Construcción
 

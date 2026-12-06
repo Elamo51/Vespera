@@ -8,6 +8,7 @@
 - [x] Crear la especificación inicial.
 - [x] Instalar herramientas de live-build.
 - [x] Crear configuración reproducible de live-build.
+- [x] Definir la lista de paquetes para el sistema Live y el instalado.
 - [ ] Construir y comprobar la primera ISO técnica.
 - [ ] Probar arranque BIOS y UEFI en una VM nueva.
 - [ ] Probar instalación y reinicio con el instalador provisional.
@@ -26,6 +27,7 @@
 - [ ] Branding restante: splash, Plymouth, tema Plasma e iconos.
 - [ ] Integrar Timeshift con pkexec.
 - [ ] Integrar Kup.
+- [ ] Configurar Flathub en Discover y probar la gestión de Flatpak.
 - [ ] Auditar servicios y niveles de privacidad.
 - [ ] Definir actualizaciones y gestión de kernels.
 - [ ] Probar en VM y hardware real.
@@ -34,7 +36,7 @@
 
 - [ ] App de bienvenida.
 - [ ] Detección de hardware y recomendación de perfil.
-- [ ] Completar y validar el único diseño de escritorio de Vespera.
+- [ ] Completar y validar el diseño único: panel superior y dock inferior.
 - [ ] Firewall con interfaz.
 - [ ] Panel de hardware.
 - [ ] Matriz de compatibilidad ampliada.

@@ -27,10 +27,15 @@ for file in \
     "$SDDM_SOURCE/metadata.desktop" \
     "$SDDM_SOURCE/theme.conf" \
     "$SDDM_SOURCE/Main.qml" \
+    "$SDDM_SOURCE/BottomBar.qml" \
     "$SDDM_SOURCE/assets/vespera.svg"
 do
     [[ -f "$file" ]] || die "Falta el archivo: $file"
 done
+
+if ! grep -Fq 'BottomBar {' "$SDDM_SOURCE/Main.qml"; then
+    die "Main.qml no instancia BottomBar.qml."
+fi
 
 # Comprobar que el tema Plasma tiene el identificador correcto.
 python3 - "$PLASMA_SOURCE/metadata.json" <<'PY'
@@ -55,7 +60,7 @@ if [[ -n "$(find "$PLASMA_SOURCE" "$SDDM_SOURCE" -type l -print -quit)" ]]; then
 fi
 
 # Comprobar herramientas necesarias.
-for command in sudo python3 kwriteconfig6 plasma-apply-lookandfeel sudo; do
+for command in sudo python3 kwriteconfig6 plasma-apply-lookandfeel; do
     command -v "$command" >/dev/null 2>&1 ||
         die "No encuentro el comando $command."
 done
@@ -115,6 +120,9 @@ backup_file \
     "10-vespera.conf-anterior"
 
 cat > /etc/sddm.conf.d/10-vespera.conf <<'EOF'
+[General]
+InputMethod=qtvirtualkeyboard
+
 [Theme]
 ThemeDir=/usr/share/sddm/themes
 Current=Vespera
@@ -149,6 +157,8 @@ if [[ -n "$TARGET_USER" && "$TARGET_USER" != "root" ]]; then
     TARGET_UID="$(id -u "$TARGET_USER")"
 
     if [[ -n "$TARGET_HOME" ]]; then
+
+        install -d -m 700 -o "$TARGET_USER" -g "$(id -gn "$TARGET_USER")" "$TARGET_HOME/.config"
 
         sudo -u "$TARGET_USER" -- env HOME="$TARGET_HOME" \
             kwriteconfig6 \

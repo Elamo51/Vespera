@@ -130,16 +130,20 @@ No se establecerán todavía valores definitivos para sombras, transparencias o 
 
 ## 7. Paneles y escritorio
 
-Vespera utilizará KDE Plasma nativo, sin desarrollar un entorno
-de escritorio propio.
+Vespera utilizará KDE Plasma nativo, sin desarrollar un entorno de
+escritorio propio.
 
-Habrá un único diseño oficial, sin variantes alternativas.
-Utilizará un panel inferior, widgets nativos de KDE y un escritorio
-vacío por defecto.
+Habrá un único diseño oficial:
 
-El usuario podrá configurar el panel, mantenerlo visible o utilizar
-el autoocultamiento, y personalizar escritorios virtuales y la vista
-general de ventanas.
+- Panel superior principal con reloj, estado del sistema y controles.
+- Dock inferior centrado con lanzadores y tareas.
+- Escritorio vacío por defecto, sin iconos.
+
+La composición está implementada en:
+`branding/theme/Vespera/contents/layouts/org.kde.plasma.desktop-layout.js`.
+
+El usuario podrá personalizar el panel, el dock, su comportamiento
+y los escritorios virtuales. No habrá variantes alternativas de diseño.
 
 ## 8. Widgets y elementos de interfaz
 
@@ -321,7 +325,7 @@ Se revisarán las licencias antes de incorporar recursos externos.
 - Paleta violeta-magenta.
 - Único tema oficial: Vespera Dark, sin variante clara.
 - Un único diseño oficial de escritorio.
-- Panel inferior y escritorio vacío por defecto.
+- Panel superior principal y dock inferior centrado; escritorio vacío por defecto.
 - Radios de 8, 12, 16 y 24 px.
 - Iconos propios para elementos esenciales y Breeze como alternativa.
 - Uso de componentes nativos de KDE Plasma.

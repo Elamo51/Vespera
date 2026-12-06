@@ -1,0 +1,42 @@
+# Paquetes presentes tanto en el sistema Live como en el instalado.
+# Debian Live: lista .list.chroot_install.
+
+# Sistema básico
+sudo
+ca-certificates
+iproute2
+nano
+
+# KDE Plasma
+plasma-desktop
+plasma-workspace
+
+# Sesiones gráficas
+kwin-wayland
+kwin-x11
+xserver-xorg
+xauth
+
+# Gestor de inicio
+sddm
+
+# Teclado virtual Qt para SDDM
+qml6-module-qtquick-virtualkeyboard
+qt6-virtualkeyboard-plugin
+
+# Red y audio
+network-manager
+plasma-nm
+plasma-pa
+pipewire-audio
+wireplumber
+
+# Aplicaciones esenciales
+dolphin
+konsole
+vlc
+
+# Discover y Flatpak
+plasma-discover
+plasma-discover-backend-flatpak
+flatpak

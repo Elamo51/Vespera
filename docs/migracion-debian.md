@@ -6,7 +6,7 @@
 ## Entorno anterior
 - Kubuntu 26.04.1 en VirtualBox.
 - Windows 11 como sistema anfitrión.
-- Repositorio privado de GitHub.
+- Repositorio privado en el momento de la migración (actualmente público).
 
 La VM anterior queda como referencia histórica. No será la base
 de la distribución.
@@ -34,7 +34,7 @@ de la distribución.
 - Revisar archivos heredados de Kubuntu antes de utilizarlos.
 - No aplicar configuraciones antiguas directamente.
 - Preparar y probar live-build.
-- Construir primero una imagen técnica mínima.
+- Construir y probar una imagen técnica de escritorio; el instalador Debian Live sigue siendo provisional.
 
 La migración del entorno no significa que la distribución esté
 construida ni que sus funciones hayan sido probadas.
